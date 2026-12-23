@@ -1,0 +1,15 @@
+# Settings behind the numbers in the README.
+data:
+  tile_size: 128
+  tiles_per_slide: 20
+  n_slides: 10
+  touching_fraction: 0.35
+
+train:
+  epochs: 25
+  batch_size: 8
+  lr: 0.003
+  weight_decay: 0.0001
+  patience: 6
+  positive_weight: 2.0
+  device: auto
